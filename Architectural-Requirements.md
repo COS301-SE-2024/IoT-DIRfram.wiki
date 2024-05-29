@@ -61,6 +61,50 @@
 - **Usage:** Notify external systems or onboard storage modules when new data is retrieved.
 - **Benefit:** Decouples data retrieval from data storage/transmission, promoting scalability.
 
+### Simple Diagram Representing the usage of the different patterns
+```mermaid
+graph TD
+    A[User Interface] -->|Interacts with| B[Presentation Layer]
+    B -->|Calls| C[Business Logic Layer]
+    C -->|Fetches/Stores Data| D[Data Access Layer]
+    D -->|Communicates with| E[IoT Devices]
+    
+    subgraph Architectural Patterns
+        B[Presentation Layer]
+        C[Business Logic Layer]
+        D[Data Access Layer]
+    end
+
+    subgraph Business Logic Layer
+        F[Singleton Pattern]
+        G[Factory Pattern]
+        H[Observer Pattern]
+    end
+
+    subgraph Data Access Layer
+        I[USB Communication Handler]
+        J[UART Communication Handler]
+    end
+
+    F --> C
+    G --> D
+    H --> D
+
+    D -->|Handles USB| I
+    D -->|Handles UART| J
+
+    I -->|Fetch Data| E
+    J -->|Fetch Data| E
+```
+
+### Explanation of Diagram
+
+- **User Interface:** Represents the interface for configuring and monitoring the system.
+- **Presentation Layer:** Handles user interactions and passes requests to the Business Logic Layer.
+- **Business Logic Layer:** Manages the core functionalities, including data retrieval, processing, and decision-making. Implements the **Singleton Pattern** to ensure a single instance of the data retrieval manager, the **Factory Pattern** to create communication handlers, and the **Observer Pattern** to notify when new data is retrieved.
+- **Data Access Layer:** Manages communication with IoT devices and handles data storage. It includes handlers for USB and UART communication.
+- **IoT Devices:** Represents the devices connected to the Raspberry Pi via USB or UART.
+
 ### Constraints
 
 #### Hardware Constraints
