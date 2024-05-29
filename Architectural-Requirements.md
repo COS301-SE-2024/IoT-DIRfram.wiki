@@ -15,9 +15,9 @@
 - **Target:** Maximum downtime of 8.76 hours per year (if uptime is 99.9%).
 
 #### Scalability
-- **Requirement:** The system must support a minimum of 1 concurrent IoT device connection.
+- **Requirement:** The system must support a minimum of 1 concurrent IoT device connection per Raspberry Pi and storage and upload capability of a minimum of 4 devices at any given time.
 - **Metric:** Number of concurrent connections.
-- **Target:** Support for 4+ devices without performance degradation.
+- **Target:** Support for 4+ devices concurrently per Raspberry Pi as well as 50+ concurrent connections to cloud storage without performance degradation .
 
 #### Security
 - **Requirement:** The system must securely transmit data to external systems using encryption.
