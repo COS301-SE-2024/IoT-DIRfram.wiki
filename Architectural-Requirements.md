@@ -15,9 +15,9 @@
 - **Target:** Maximum downtime of 8.76 hours per year (if uptime is 99.9%).
 
 #### Scalability
-- **Requirement:** The system must support up to 50 concurrent IoT device connections (the number will be finalized at a later stage).
+- **Requirement:** The system must support a minimum of 1 concurrent IoT device connection.
 - **Metric:** Number of concurrent connections.
-- **Target:** Support for 50 devices without performance degradation.
+- **Target:** Support for 4+ devices without performance degradation.
 
 #### Security
 - **Requirement:** The system must securely transmit data to external systems using encryption.
