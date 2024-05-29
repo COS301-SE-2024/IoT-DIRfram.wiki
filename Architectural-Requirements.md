@@ -122,5 +122,3 @@ graph TD
 #### Data Storage Constraints
 - Onboard storage will use a MicroSD card with at least 8GB capacity.
 - External systems must support XML data format for compatibility.
-
-This architectural document outlines the key requirements and patterns necessary to design and implement the IoT DIRfram project effectively. By adhering to these guidelines, the system will meet its performance, reliability, and scalability goals while ensuring maintainability, security, and usability.
