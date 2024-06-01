@@ -9,5 +9,4 @@ Learn more about the project's architecture, coding standards and more.
 
 - [Architecture](https://github.com/COS301-SE-2024/IoT-DIRfram/wiki/Architectural-Requirements)
 - [User Stories](https://github.com/COS301-SE-2024/IoT-DIRfram/wiki/User-Stories)
-- [Coding Standards]
-- [Project Board](https://github.com/orgs/COS301-SE-2024/projects/50)
+- [Coding Standards](https://github.com/COS301-SE-2024/IoT-DIRfram/wiki/Coding-Standards)
