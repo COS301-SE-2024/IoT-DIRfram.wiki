@@ -2,7 +2,7 @@
 
 Requirement: The system must retrieve data from IoT devices via USB and UART connections.
 Description: When a new IoT device is connected, the system should automatically detect the device type and initiate data retrieval using the appropriate communication handler (USB, UART).
-## Performance Target: Data must be retrieved within 5 seconds of device connection 95% of the time.
+Performance Target: Data must be retrieved within 5 seconds of device connection 95% of the time.
 
 # Data Processing and Storage:
 
