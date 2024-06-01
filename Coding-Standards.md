@@ -1,4 +1,4 @@
-# Coding Standards/Guidelines/Principles
+# Coding Standards/Guidelines
 
 ## Overview
 
