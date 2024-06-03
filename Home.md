@@ -7,7 +7,7 @@ This project aims to develop software for a Raspberry Pi that automatically exec
 ### Overview
 Learn more about the project's architecture, coding standards and more.
 
-- [Architecture](https://github.com/COS301-SE-2024/IoT-DIRfram/wiki/Architectural-Requirements)
+- [Architectural Requirements](https://github.com/COS301-SE-2024/IoT-DIRfram/wiki/Architectural-Requirements)
 - [Class Diagram](https://github.com/COS301-SE-2024/IoT-DIRfram/wiki/Class-Diagram)
 - [Coding Standards](https://github.com/COS301-SE-2024/IoT-DIRfram/wiki/Coding-Standards)
 - [Functional Requirements](https://github.com/COS301-SE-2024/IoT-DIRfram/wiki/Functional-Requirements)
