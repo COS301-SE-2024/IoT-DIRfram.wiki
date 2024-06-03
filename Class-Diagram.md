@@ -1,0 +1,5 @@
+# Current iteration
+
+Below is the current iteration of the Class diagram:
+
+![IoTDIRfram - class diagram](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/04e802dd-e8c1-45eb-98ff-953e238b6fdf)
