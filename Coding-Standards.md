@@ -6,21 +6,26 @@ Our project focuses on developing a software solution for the Raspberry Pi platf
 
 ### Development Tools
 
-For development, we will use Python, leveraging its extensive libraries and simplicity for IoT applications.
+For development, we will use:
+- **Python**: Leveraging its extensive libraries and simplicity for IoT applications.
+- **React**: For frontend development to create a seamless and intuitive user interface.
+- **Node.js**: For backend development to manage data storage, user authentication, and other essential features.
 
 ### Components Library
 
-Make use of Python’s `pyusb` for USB communication and `xml.etree.ElementTree` for XML data formatting and parsing.
+- **Python**: Use `pyusb` for USB communication and `xml.etree.ElementTree` for XML data formatting and parsing.
+- **React**: Use [Material UI Core](https://mui.com/material-ui/getting-started/) to create all of the components.
+- **Node.js**: Use Express.js for server-side logic and API endpoints.
 
 ### Database and Backend
 
-For data storage, we will utilize local storage on the Raspberry Pi, leveraging the file system for XML data storage. Future extensions could include integration with external databases or cloud storage solutions.
+For data storage, we will utilize:
+- **Local storage on the Raspberry Pi**: Leveraging the file system for XML data storage.
+- **Future extensions**: Integration with external databases or cloud storage solutions like MongoDB or Firebase.
 
 ### File and Folder Naming Conventions
 
-File and folder names should be in snake_case wherever possible.
-
-The reason for avoiding uppercase letters is to ensure compatibility across different filesystems and avoid issues with case sensitivity, especially when using `git`.
+File and folder names should be in snake_case wherever possible to ensure compatibility across different filesystems and avoid issues with case sensitivity, especially when using `git`.
 
 For example, on Windows systems `this_is_a_file.py` and `thisIsAFile.py` are considered equivalent, but those would be considered distinct names on non-Windows systems (macOS and Linux variants).
 
@@ -71,7 +76,7 @@ For example, on Windows systems `this_is_a_file.py` and `thisIsAFile.py` are con
     > Incorrect
     ```python
     def read_data_from_device(device):
-        if not device.is_connected():
+        if not device is_connected():
             return None
         return device.read_data()
     ```
@@ -93,6 +98,138 @@ For example, on Windows systems `this_is_a_file.py` and `thisIsAFile.py` are con
 4. **Function and Variable Names:**
 
     - Names should be descriptive and unambiguous. Avoid single-letter names except for loop counters.
+
+## React Code
+
+1. **Component Naming Conventions:**
+
+    - **Component Files and Names:** Use PascalCase for React components and their filenames.
+
+    > Correct
+    ```jsx
+    // Component file: MyComponent.jsx
+    function MyComponent() {
+        return <div>My Component</div>;
+    }
+    ```
+
+    > Incorrect
+    ```jsx
+    // Component file: myComponent.jsx
+    function myComponent() {
+        return <div>My Component</div>;
+    }
+    ```
+
+2. **JSX Syntax:**
+
+    - Use self-closing tags for elements without children.
+
+    > Correct
+    ```jsx
+    <input type="text" />
+    ```
+
+    > Incorrect
+    ```jsx
+    <input type="text"></input>
+    ```
+
+3. **CSS and Styling:**
+
+    - Use CSS modules or styled-components for styling React components. Class names should be in kebab-case.
+
+    > Correct
+    ```jsx
+    import styles from './MyComponent.module.css';
+
+    function MyComponent() {
+        return <div className={styles.myComponent}>My Component</div>;
+    }
+    ```
+
+    > Incorrect
+    ```jsx
+    import './MyComponent.css';
+
+    function MyComponent() {
+        return <div className="MyComponent">My Component</div>;
+    }
+    ```
+
+## Node.js Code
+
+1. **General Naming Conventions:**
+
+    - **Variables and Functions:** Use camelCase for variable and function names.
+    
+    > Correct
+    ```javascript
+    function getDeviceInfo() {
+        const deviceName = "Raspberry Pi";
+    }
+    ```
+
+    > Incorrect
+    ```javascript
+    function get_device_info() {
+        const device_name = "Raspberry Pi";
+    }
+    ```
+
+    - **Classes:** Use PascalCase for class names.
+    
+    > Correct
+    ```javascript
+    class DeviceManager {
+        // ...
+    }
+    ```
+
+    > Incorrect
+    ```javascript
+    class device_manager {
+        // ...
+    }
+    ```
+
+2. **Error Handling:**
+
+    - Use exceptions to handle errors and special conditions. Do not use return codes or other error indicators.
+
+    > Correct
+    ```javascript
+    function readDataFromDevice(device) {
+        if (!device.isConnected()) {
+            throw new Error("Device not connected");
+        }
+        return device.readData();
+    }
+    ```
+
+    > Incorrect
+    ```javascript
+    function readDataFromDevice(device) {
+        if (!device.isConnected()) {
+            return null;
+        }
+        return device.readData();
+    }
+    ```
+
+3. **Constants:**
+
+    - Constants should be defined at the top of the file and use all uppercase letters with underscores separating words.
+
+    > Correct
+    ```javascript
+    const MAX_VOLTAGE = 5.0;
+    ```
+
+    > Incorrect
+    ```javascript
+    const maxVoltage = 5.0;
+    ```
 
 ## Git Usage and Branching Model
 
