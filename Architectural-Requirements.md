@@ -4,35 +4,35 @@
 
 ### Quality Requirements
 
-#### Performance
-- **Requirement:** The system must retrieve data from IoT devices within 5 seconds of connection (can be modified).
-- **Metric:** Data retrieval time.
-- **Target:** 95% of data retrievals complete within 5 seconds.
+1. **Performance**
+   - **Requirement:** The system must retrieve data from IoT devices within 5 seconds of connection (can be modified).
+   - **Metric:** Data retrieval time.
+   - **Target:** 95% of data retrievals complete within 5 seconds.
 
-#### Reliability
-- **Requirement:** The system should have an uptime of 99.9% to ensure continuous availability.
-- **Metric:** System uptime percentage.
-- **Target:** Maximum downtime of 8.76 hours per year (if uptime is 99.9%).
+2. **Reliability**
+   - **Requirement:** The system should have an uptime of 99.9% to ensure continuous availability.
+   - **Metric:** System uptime percentage.
+   - **Target:** Maximum downtime of 8.76 hours per year (if uptime is 99.9%).
 
-#### Scalability
-- **Requirement:** The system must support a minimum of 1 concurrent IoT device connection per Raspberry Pi and storage and upload capability of a minimum of 4 devices at any given time.
-- **Metric:** Number of concurrent connections.
-- **Target:** Support for 4+ devices concurrently per Raspberry Pi as well as 50+ concurrent connections to cloud storage without performance degradation .
+3. **Scalability**
+   - **Requirement:** The system must support a minimum of 1 concurrent IoT device connection per Raspberry Pi and storage and upload capability of a minimum of 4 devices at any given time.
+   - **Metric:** Number of concurrent connections.
+   - **Target:** Support for 4+ devices concurrently per Raspberry Pi as well as 50+ concurrent connections to cloud storage without performance degradation.
 
-#### Security
-- **Requirement:** The system must securely transmit data to external systems using encryption.
-- **Metric:** Use of encryption protocols.
-- **Target:** 100% of data transmissions encrypted using TLS or equivalent.
+4. **Security**
+   - **Requirement:** The system must securely transmit data to external systems using encryption.
+   - **Metric:** Use of encryption protocols.
+   - **Target:** 100% of data transmissions encrypted using TLS or equivalent.
 
-#### Maintainability
-- **Requirement:** The system should allow for easy updates and maintenance.
-- **Metric:** Time required to apply updates.
-- **Target:** Updates applied within 30 minutes with minimal downtime.
+5. **Maintainability**
+   - **Requirement:** The system should allow for easy updates and maintenance.
+   - **Metric:** Time required to apply updates.
+   - **Target:** Updates applied within 30 minutes with minimal downtime.
 
-#### Usability
-- **Requirement:** The system must have a simple configuration interface for selecting storage options.
-- **Metric:** User satisfaction and task completion time.
-- **Target:** 90% user satisfaction with configuration interface and task completion within 5 minutes.
+6. **Usability**
+   - **Requirement:** The system must have a simple configuration interface for selecting storage options.
+   - **Metric:** User satisfaction and task completion time.
+   - **Target:** 90% user satisfaction with configuration interface and task completion within 5 minutes.
 
 ## Architectural Strategies
 
