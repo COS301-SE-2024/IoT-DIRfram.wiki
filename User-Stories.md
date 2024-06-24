@@ -39,6 +39,6 @@ Creating user stories for a website where users can view IoT serial data extract
 #### 5. User Profile and Settings
 - **User Story 6**: As a **user**, I want to update my profile information (e.g., name, email) so that my account details are current.
 
-#### 7. Help and Support
+#### 6. Help and Support
 - **User Story 7**: As a **user**, I want to access a help section or FAQ so that I can find answers to common questions and troubleshoot issues.
 - **User Story 8**: As a **user**, I want to contact support via email so that I can get help with any problems I encounter.
