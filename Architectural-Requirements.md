@@ -4,7 +4,7 @@
 
 ### Quality Requirements and Architectural Strategies
 
-1. #### Performance
+#### 1. Performance
 
 **Requirement:**
 - The system must retrieve data from IoT devices within 20 seconds of connection.
@@ -20,7 +20,7 @@
 2. **Edge Computing:** Process data at the edge (Raspberry Pi) before sending it to the cloud to reduce latency.
 3. **Caching:** Implement caching mechanisms to store frequently accessed data locally.
 
-2. #### Reliability
+#### 2. Reliability
 
 **Requirement:**
 - The system should have an uptime of 99.9% to ensure continuous availability.
@@ -37,7 +37,7 @@
 3. **Scalable Infrastructure:** Utilize cloud services with high availability guarantees.
 4. **Backup Systems:** Regularly backup data and system configurations to quickly restore operations after a failure.
 
-3. #### Scalability
+#### 3. Scalability
 
 **Requirement:**
 - The system must support a minimum of 1 concurrent IoT device connection per Raspberry Pi and storage and upload capability of a minimum of 4 devices at any given time.
@@ -53,7 +53,7 @@
 2. **Microservices Architecture:** Break down the system into smaller services that can be scaled independently.
 3. **Asynchronous Processing:** Use asynchronous processing for tasks that do not require immediate responses.as needed.
 
-4. #### Security
+#### 4. Security
 
 **Requirement:**
 - The system must securely transmit data to external systems using encryption.
@@ -69,7 +69,7 @@
 2. **Authentication:** Implement strong authentication mechanisms (API keys) for accessing the system.
 3. **Data Integrity:** Use cryptographic hash functions to ensure data integrity during transmission.
 
-5. #### Maintainability
+#### 5. Maintainability
 
 **Requirement:**
 - The system should allow for easy updates and maintenance.
@@ -87,7 +87,7 @@
 4. **Logging and Monitoring:** Implement detailed logging and monitoring to quickly identify and troubleshoot issues.
 5. **Version Control:** Use version control systems to manage and track changes in the codebase.
 
-6. #### Usability
+#### 6. Usability
 
 **Requirement:**
 - The system must have a simple configuration interface for selecting storage options.
