@@ -21,7 +21,7 @@ For development, we will use:
 
 For data storage, we will utilize:
 - **Local storage on the Raspberry Pi**: Leveraging the file system for XML data storage.
-- **Future extensions**: Integration with external databases or cloud storage solutions like MongoDB or Firebase.
+- **Database**: We have chosen to use MongoDB Atlas as our database which is a noSQL database. This is necessary due to the information we store from the raspberry pi.
 
 ### File and Folder Naming Conventions
 
