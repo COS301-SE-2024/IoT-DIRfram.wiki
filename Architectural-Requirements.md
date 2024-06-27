@@ -214,6 +214,9 @@ graph TD
     J -->|Fetch Data| E
 ```
 
+### Updated Architectural Diagram
+![Architectural Diagram drawio](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/111583652/1a059d07-8e99-4f0a-8820-b26b1a125e12)
+
 ### Explanation of Diagram
 
 - **User Interface:** Represents the interface for configuring and monitoring the system.
