@@ -215,7 +215,7 @@ graph TD
 ```
 
 ### Updated Architectural Diagram
-![Architectural Diagram drawio](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/111583652/1a059d07-8e99-4f0a-8820-b26b1a125e12)
+![Architectural Diagram drawio](https://github.com/user-attachments/assets/18ad3832-601b-4bd0-8fc8-42f14be7dc21)
 
 ### Explanation of Diagram
 
