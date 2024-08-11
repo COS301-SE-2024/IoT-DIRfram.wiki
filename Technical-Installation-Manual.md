@@ -136,4 +136,3 @@ cd IoT-DIRfram
 - Make sure to set up the `.env` files in both the frontend and backend folders according to the provided information.
 - If you encounter any issues, feel free to reach out for assistance.
 
-```
