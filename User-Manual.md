@@ -48,7 +48,9 @@ Here’s a breakdown of the components used in the system and how they work toge
 
 - **ADC (Analog-to-Digital Converter)**: The ADC takes the analog signals (current measurements) from the SEN0211 sensor and converts them into digital data that the Raspberry Pi can read and process.
 
-- **Raspberry Pi**: The Raspberry Pi acts as the central hub of the system. It collects data from the IoT device via USB and from the SEN0211 sensor via I2C (a communication protocol). The Pi then uploads this data to a cloud server for storage and access.
+- **FT232 Module**: The UART pins of the IoT device are connected to the FT232 module. This module converts the UART communication from the IoT device into a USB signal that the Raspberry Pi can understand. It’s used to retrieve the firmware version and chip model information from the IoT device.
+
+- **Raspberry Pi**: The Raspberry Pi acts as the central hub of the system. It collects data from the IoT device via the FT232 module connected to the USB port and from the SEN0211 sensor via I2C. The Pi then uploads this data to a cloud server for storage and access.
 
 ![diagram_current](https://github.com/user-attachments/assets/5a0a1bf1-0ccc-4c48-b71e-aeb191059ff0)
 
