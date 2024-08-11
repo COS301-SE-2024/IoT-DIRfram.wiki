@@ -167,11 +167,11 @@
 - **Description:** The system will be divided into small, independent services that communicate over a network. Each service will handle a specific aspect of the system, such as data retrieval, data storage, and data transmission.
 - **Benefits:** Scalability, flexibility, and fault isolation.
 
-####Event-Driven Architecture
+#### Event-Driven Architecture
 - **Description:** Use events to trigger actions such as data retrieval and storage
 - **Benefits:** Improved performance, scalability, and system resilience.
 
-####Client-Server Architecture
+#### Client-Server Architecture
 - **Description:** Implement a client-server model where the Raspberry Pi acts as a client, and the cloud or external system as the server.
 - **Benefits:** Scalability, security, maintainability.
 
