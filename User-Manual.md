@@ -1,7 +1,5 @@
 # User Manual - Version 3
 
-Certainly! Here’s a more detailed description for each section of the user manual, with added explanations and instructions:
-
 ### 1. Introduction
 
 **Welcome to the IoT Device Data Retrieval System!**
