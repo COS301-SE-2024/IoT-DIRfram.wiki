@@ -9,6 +9,7 @@ This system is designed to help you monitor and manage your IoT devices effortle
 Whether you’re a tech enthusiast or simply someone who needs to keep track of their devices, our system makes the process easy and straightforward. You don’t need to be a technical expert—our user-friendly interface and automated processes handle everything for you.
 
 ## Below is a very simple UML Deployment Diagram of  our system:
+```
 
 +-------------------+      HTTP/HTTPS      +-------------------+
 |  User Device      | <------------------> |    Web Server      |
@@ -31,6 +32,7 @@ Whether you’re a tech enthusiast or simply someone who needs to keep track of 
 |  IoT Device        |
 | (Connected via USB)|
 +-------------------+
+```
 
 ### 2. System Components
 
