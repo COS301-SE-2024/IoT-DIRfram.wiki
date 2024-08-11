@@ -8,6 +8,30 @@ This system is designed to help you monitor and manage your IoT devices effortle
 
 Whether you’re a tech enthusiast or simply someone who needs to keep track of their devices, our system makes the process easy and straightforward. You don’t need to be a technical expert—our user-friendly interface and automated processes handle everything for you.
 
+## Below is a very simple UML Deployment Diagram of  our system:
+
++-------------------+      HTTP/HTTPS      +-------------------+
+|  User Device      | <------------------> |    Web Server      |
+| (Laptop, Phone)   |                      |   (Node.js App)    |
+| - React App       |                      +-------------------+
++-------------------+                                  |
+                                                    Network
+                                                       |
+                                                       V
++-------------------+      Network Communication    +-------------------+
+| Raspberry Pi      | <-------------------------->  |  Database Server   |
+| (Data Collection  |                               | (MongoDB Atlas)    |
+|    Script)        |                               +-------------------+
++-------------------+
+          |
+      I2C & UART
+          |
+          V
++-------------------+
+|  IoT Device        |
+| (Connected via USB)|
++-------------------+
+
 ### 2. System Components
 
 **Understanding the Hardware Setup**
