@@ -1,4 +1,5 @@
-#User Manual - Version 3
+# User Manual - Version 3
+
 - **Splash Page**
  - The *Splash* page is the landing page of the website which details the information regarding the project. You can navigate to log in or sign up using this page.
 ![splash](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/6965dda6-e47d-4639-91ce-28cbb0833128)
