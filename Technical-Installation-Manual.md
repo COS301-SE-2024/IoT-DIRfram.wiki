@@ -1,8 +1,9 @@
-# Hardware
 # Technical Installation Manual for Setting Up our Project on Raspberry Pi and Windows OS
 
+# Hardware
+
 ## Overview
-This manual provides detailed steps for setting up our project on a Raspberry Pi. The setup involves placing a repository in the `/usr/local/bin` directory, creating a udev rule, installing necessary packages and services, granting appropriate permissions, and ensuring required Python dependencies are installed.
+This manual provides detailed steps for setting up our project on a Raspberry Pi and the website for this project on a Windows Operating System. The setup involves placing a repository in the `/usr/local/bin` directory, creating a udev rule, installing necessary packages and services, granting appropriate permissions, and ensuring required Python dependencies are installed.
 
 ## Prerequisites
 - A Raspberry Pi running a Linux-based OS
