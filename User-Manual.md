@@ -83,6 +83,18 @@ Before you can access the data from your IoT device, you’ll need to set up an 
 
 1. **Create an account**: Visit our website and click on the “Sign Up” button. Enter your details, including your email address and a secure password.
 
+- **Splash Page**
+ - The *Splash* page is the landing page of the website which details the information regarding the project. You can navigate to log in or sign up using this page.
+![splash](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/6965dda6-e47d-4639-91ce-28cbb0833128)
+
+- **Sign-up Page**
+ - The *Sign-up* page is where a user can create an account to then access the features of our website.
+![signup](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/ee7df189-8bff-4cde-b5cd-e7fd249f80f0)
+
+- **Dashboard**
+  - The *Dashboard* is the main page of the website, it lists the Raspberry Pis currently on the system as well as info about these devices.
+![dash_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/4210d195-14ee-45de-a96b-387347b887fe)
+
 2. **Add your Raspberry Pi**: Once your account is set up, you’ll need to link your Raspberry Pi to your account. To do this, go to the “Add Device” section and enter the serial number of your Raspberry Pi. This allows the system to associate the data collected by your Pi with your account.
 
 3. **Confirm the addition**: After entering the serial number, click “Add Device.” Your Raspberry Pi is now linked to your account, and you can begin accessing the data it collects.
@@ -93,13 +105,33 @@ After linking your Raspberry Pi, you can easily view and manage the data it has 
 
 1. **Log in to your account**: Visit our website and log in using your email and password.
 
+- **Login Page**
+ - The *Login* page is where a registered user can then authenticate to access the website.
+![login](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/5f13258b-9dfa-4f87-b6ab-9f356545098b)
+
 2. **Navigate to your devices**: On the dashboard, you’ll see a list of Raspberry Pi devices associated with your account. Each Pi device is represented by an icon.
 
+- **Pi Device**
+  - This is the available devices on our system. We display the **Name and Serial number** of the device and clicking on it will take you to our *IoT Device* page.
+![device_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/f570e60b-2bec-461d-9017-cd7a4505abb6)
+
 3. **View data**: Click on the Pi device icon to view all the data extracted from that Pi. The data is organized by the date it was extracted, making it easy to find the information you need.
+
+- **IoT Device Page**
+  - Here you can view all **Serial data** that has been extracted using the selected Raspberry Pi.
+![iot_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/8225e373-4fdf-40a8-962b-df53760f815d)
 
 4. **Download data**: If you want to download the data for further analysis or record-keeping, click on the specific entry. You’ll have the option to download:
    - **XML file**: Contains the firmware and chip model information.
    - **CSV file**: Contains the current (A) data.
+
+- **Download Button**
+  - You can click this to bring up a prompt to download the data log as either **text** or **XML**.
+![download_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/fd945df2-f558-4884-af6c-85454682487e)
+
+- **Download Prompt**
+  - Enter the format of the file you want to download. eg. *'text'*
+![download_prompt](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/1309bdb5-c839-436e-b33e-75d992c7491c)
 
 **Profile Management**
 
@@ -113,30 +145,8 @@ You can also manage your profile details directly from the website. Here’s how
 
 4. **Save changes**: After updating your details, click “Save” to apply the changes. Your profile information will be updated immediately.
 
-### Visual Aids and Additional Information
-
-- **Diagrams and Photos**: Incorporate images and diagrams throughout the manual to help users understand the setup and processes.
-- **Step-by-Step Instructions**: Ensure each section includes clear, step-by-step instructions to guide users through every process.
 - **Glossary**: Add a glossary at the end of the manual to define any technical terms that couldn’t be avoided.
 
-By following this structure, your user manual will be comprehensive, easy to understand, and user-friendly, making it a valuable resource for anyone using your IoT system.
-
-
-- **Splash Page**
- - The *Splash* page is the landing page of the website which details the information regarding the project. You can navigate to log in or sign up using this page.
-![splash](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/6965dda6-e47d-4639-91ce-28cbb0833128)
-
-- **Sign-up Page**
- - The *Sign-up* page is where a user can create an account to then access the features of our website.
-![signup](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/ee7df189-8bff-4cde-b5cd-e7fd249f80f0)
-
-- **Login Page**
- - The *Login* page is where a registered user can then authenticate to access the website.
-![login](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/5f13258b-9dfa-4f87-b6ab-9f356545098b)
-
-- **Dashboard**
-  - The *Dashboard* is the main page of the website, it lists the Raspberry Pis currently on the system as well as info about these devices.
-![dash_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/4210d195-14ee-45de-a96b-387347b887fe)
 
 - **Menu Button**
   - This is the *Menu* button. It appears in the top left. Clicking it will expand the side-menu.
@@ -177,22 +187,6 @@ By following this structure, your user manual will be comprehensive, easy to und
 - **Title**
   - Click on our Name to return to the *Dashboard* at any time.
 ![main_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/73877351-1793-4865-b161-02e47425d517)
-
-- **Pi Device**
-  - This is the available devices on our system. We display the **Name and Serial number** of the device and clicking on it will take you to our *IoT Device* page.
-![device_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/f570e60b-2bec-461d-9017-cd7a4505abb6)
-
-- **IoT Device Page**
-  - Here you can view all **Serial data** that has been extracted using the selected Raspberry Pi.
-![iot_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/8225e373-4fdf-40a8-962b-df53760f815d)
-
-- **Download Button**
-  - You can click this to bring up a prompt to download the data log as either **text** or **XML**.
-![download_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/fd945df2-f558-4884-af6c-85454682487e)
-
-- **Download Prompt**
-  - Enter the format of the file you want to download. eg. *'text'*
-![download_prompt](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/1309bdb5-c839-436e-b33e-75d992c7491c)
 
 - **Delete Button**
   - Allows a user to remove device info. This will prompt you to delete said device info.
