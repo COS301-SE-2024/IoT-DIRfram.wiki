@@ -52,7 +52,7 @@ Here’s a breakdown of the components used in the system and how they work toge
 
 - **Raspberry Pi**: The Raspberry Pi acts as the central hub of the system. It collects data from the IoT device via the FT232 module connected to the USB port and from the SEN0211 sensor via I2C. The Pi then uploads this data to a cloud server for storage and access.
 
-![diagram_current](https://github.com/user-attachments/assets/5a0a1bf1-0ccc-4c48-b71e-aeb191059ff0)
+![diagram_hardware](https://github.com/user-attachments/assets/4c4894d4-149b-4b7c-aeb2-f9bde753fe0e)
 
 ### 3. How It Works
 
