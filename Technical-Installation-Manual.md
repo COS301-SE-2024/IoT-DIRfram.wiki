@@ -1,8 +1,8 @@
-# Backend
-# User Manual for Setting Up a Project on Raspberry Pi
+# Hardware
+# Technical Installation Manual for Setting Up our Project on Raspberry Pi and Windows OS
 
 ## Overview
-This manual provides detailed steps for setting up a project on a Raspberry Pi. The setup involves placing a repository in the `/usr/local/bin` directory, creating a udev rule, installing necessary packages and services, granting appropriate permissions, and ensuring required Python dependencies are installed.
+This manual provides detailed steps for setting up our project on a Raspberry Pi. The setup involves placing a repository in the `/usr/local/bin` directory, creating a udev rule, installing necessary packages and services, granting appropriate permissions, and ensuring required Python dependencies are installed.
 
 ## Prerequisites
 - A Raspberry Pi running a Linux-based OS
@@ -77,6 +77,7 @@ Dependency Issues: Ensure all Python dependencies are installed correctly.
 Conclusion
 Following these steps will set up your project on the Raspberry Pi, enabling it to automatically execute scripts upon USB device connection. Ensure all steps are followed carefully and verify each component to ensure proper setup and functionality.
 
+#
 
 # Frontend
 
