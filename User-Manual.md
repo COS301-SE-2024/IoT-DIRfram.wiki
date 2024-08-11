@@ -12,10 +12,12 @@ This manual provides detailed steps for setting up a project on a Raspberry Pi. 
 ## Step-by-Step Instructions
 
 ### 1. Place the Repository in /usr/local/bin
-Copy or clone your project repository to the `/usr/local/bin` directory:
+Copy or clone the project repository to the `/usr/local/bin` directory:
 
 ```bash
-sudo git clone https://github.com/COS301-SE-2024/IoT-DIRfram.git /usr/local/bin/
+sudo git clone https://github.com/COS301-SE-2024/IoT-DIRfram.git /tmp/iot-repo
+sudo mv /tmp/iot-repo/uart/bin/iot /usr/local/bin/
+sudo rm -rf /tmp/iot-repo
 ```
 
 ### 2. Create the udev Rule
