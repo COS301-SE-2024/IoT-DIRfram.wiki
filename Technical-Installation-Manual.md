@@ -83,7 +83,7 @@ Following these steps will set up your project on the Raspberry Pi, enabling it 
 
 Before you begin, make sure you have the following installed:
 
-- [Node.js](https://nodejs.org/) (version X.X.X or higher)
+- [Node.js](https://nodejs.org/) (version 16.0.0 or higher)
 - [Git](https://git-scm.com/)
 
 ## Cloning the Repository
@@ -95,6 +95,7 @@ git clone https://github.com/COS301-SE-2024/IoT-DIRfram.git
 cd IoT-DIRfram
 ```
 
+
 ## Setting Up the Frontend
 
 1. Navigate to the frontend folder:
@@ -103,13 +104,16 @@ cd IoT-DIRfram
    cd frontend
    ```
 
-2. Install the required dependencies:
+2. Ensure you have the required `.env` file in the frontend folder. If you don't have it, please email [codecrafters2024.capstone@gmail.com](mailto:codecrafters2024.capstone@gmail.com) for the necessary information.
+
+
+3. Install the required dependencies:
 
    ```bash
    npm install
    ```
 
-3. Start the frontend application:
+4. Start the frontend application:
 
    ```bash
    npm start
@@ -123,7 +127,7 @@ cd IoT-DIRfram
    cd ../backend
    ```
 
-2. Ensure you have the required `.env` file. If you don't have it, please email [codecrafters2024.capstone@gmail.com](mailto:codecrafters2024.capstone@gmail.com) for the necessary information.
+2. Ensure you have the required `.env` file in the backend folder. If you don't have it, please email [codecrafters2024.capstone@gmail.com](mailto:codecrafters2024.capstone@gmail.com) for the necessary information.
 
 3. Start the backend server:
 
