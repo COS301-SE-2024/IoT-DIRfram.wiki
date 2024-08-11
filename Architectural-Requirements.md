@@ -27,15 +27,18 @@
 
 **Metric:**
 - System uptime percentage.
+- Data retrieval success rate.
 
 **Target:**
 - Maximum downtime of 8.76 hours per year (if uptime is 99.9%).
+- The retrieved data for the voltage reading are reliable and have has a small to no error ratio.
 
 **Architectural Strategies:**
 1. **Redundancy:** Implement redundant components and failover mechanisms to ensure system availability.
 2. **Health Monitoring:** Use monitoring tools to continuously check the health of the system and detect issues early.
 3. **Scalable Infrastructure:** Utilize cloud services with high availability guarantees.
 4. **Backup Systems:** Regularly backup data and system configurations to quickly restore operations after a failure.
+5. **Data integrity Checks:** Validate the integrity of retrieved data before processing.
 
 #### 3. Scalability
 
@@ -59,13 +62,13 @@
 - The system must securely transmit data to external systems using encryption.
 
 **Metric:**
-- Use of encryption protocols.
+- Use of encryption protocols for data storage and transmission.
 
 **Target:**
 - 100% of data transmissions encrypted using TLS or equivalent.
 
 **Architectural Strategies:**
-1. **Encryption:** Use hashing for sensitive data transmissions.
+1. **Encryption:** Use hashing for sensitive data transmissions such as passwords.
 2. **Authentication:** Implement strong authentication mechanisms (API keys) for accessing the system.
 3. **Data Integrity:** Use cryptographic hash functions to ensure data integrity during transmission.
 
@@ -75,7 +78,7 @@
 - The system should allow for easy updates and maintenance.
 
 **Metric:**
-- Time required to apply updates.
+- Time required to apply updates or make modifications.
 
 **Target:**
 - Updates applied within 30 minutes with minimal downtime.
@@ -90,7 +93,7 @@
 #### 6. Usability
 
 **Requirement:**
-- The system must have a simple configuration interface for selecting storage options.
+- The system must have a simple configuration interface for selecting storage options. System also has a help button for users if they have any query.
 
 **Metric:**
 - User satisfaction and task completion time.
