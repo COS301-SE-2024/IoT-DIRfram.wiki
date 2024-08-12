@@ -139,42 +139,18 @@ You can also manage your profile details directly from the website. Here’s how
 
 1. **Access your profile**: Once logged in, click on your username or profile icon to access the profile page.
 
+![IoT-DIRfram - Opera 2024_08_12 12_31_48](https://github.com/user-attachments/assets/38cffdab-25a8-4bb8-9a2f-042301f672d7)
+
 2. **Edit your details**: On the profile page, you can edit your name, surname, age, email, and password. Simply click on the field you want to update, enter the new information, and save the changes.
 
-3. **Update your password**: To change your password, enter your current password for verification, followed by the new password. Make sure your new password is strong and secure.
+3. **Update your password**: To 
+change your password, enter your current password for verification, followed by the new password. Make sure your new password is strong and secure.
 
 4. **Save changes**: After updating your details, click “Save” to apply the changes. Your profile information will be updated immediately.
-
-- **Glossary**: Add a glossary at the end of the manual to define any technical terms that couldn’t be avoided.
-
-
-- **Menu Button**
-  - This is the *Menu* button. It appears in the top left. Clicking it will expand the side-menu.
-![menu_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/fd8cdb3a-d7a3-4169-8e86-bd6f2cff9340)
-
-- **Side-menu**
-  - This is the side menu. It appears after the *Menu* button is clicked. This allows you to navigate to various pages as well as log out.
-![side_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/06f9c295-8289-49d5-8bc9-863243e30ccc)
-
-- **Pages**
-  - This lists the various pages that are currently accessible.
-![side_nav_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/a0d29b19-f921-40ba-b49a-6109f08fb8fd)
-
-- **Logout**
-  - This button will log you out. It appears in the bottom of the side menu. This returns you to our splash page.
-![logout_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/0de92dc7-5bbb-4622-abce-047ef8ab6c23)
-
-- **Navigation**
-  - These appear in the top right. You can use these icons to navigate between previously accessed tabs/pages.
-![nav_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/4c0a7a30-5ea5-4da2-80e1-681093de1577)
 
 - **Help Icon**
   - This icon provides help within the application. It appears in the bottom right.
 ![help_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/b925baba-1800-418e-a060-e4c24a53e7ce)
-
-- **Header**
-  - The header includes our *Name*, *Navigation*, *About* icon as well as *Menu* icon. The header is fixed to the top of the page.
-![header_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/8cf5bf44-3156-475c-8ad8-16927b707f0d)
 
 - **About icon**
   - This takes you to the *About* section of our web application.
@@ -184,22 +160,6 @@ You can also manage your profile details directly from the website. Here’s how
   - This page relates to documentation and Architectural requirements of our application.
 ![about](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/802afb3b-57d1-4efb-bd91-e41c359e0e3d)
 
-- **Title**
-  - Click on our Name to return to the *Dashboard* at any time.
-![main_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/73877351-1793-4865-b161-02e47425d517)
+***
+For More information or errors, please contact [codecrafters2024.capstone@gmail.com](mailto:codecrafters2024.capstone@gmail.com).
 
-- **Delete Button**
-  - Allows a user to remove device info. This will prompt you to delete said device info.
-![delete_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/d8b12ddb-b8c4-409d-888e-8e1989fa619b)
-
-- **Delete Prompt**
-  - Prompt asking if a user wants to delete a device. Clicking *Okay* will delete this info **PERMANENTLY**.
-![delete_prompt](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/f8c3a3bf-2ebb-43cb-b378-61a960b86db4)
-
-- **IoT Info**
-  - This section lists the **Firmware and Chip info** that has been extracted from a selected IoT device.
-![iot_info_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/a717fe76-39e0-4e47-b047-cbd74af77715)
-
-- **Raw data**
-  - Preview of the entirety of the raw data extracted. This is the data that will be downloaded.
-![data_point](https://github.com/COS301-SE-2024/IoT-DIRfram/assets/102994572/d30cc63d-ca96-4c89-ab52-770abcd41ae2)
