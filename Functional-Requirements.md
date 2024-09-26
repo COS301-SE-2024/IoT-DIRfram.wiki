@@ -105,3 +105,20 @@
 **Data Deletion:** Provide secure mechanisms for users to delete data entries, ensuring data integrity. Only the user is allowed to delete their own devices, comments or posts.
 
 **Usability Target:** Ensure data viewing and deletion functionalities are intuitive and responsive.
+
+## 9. Posts and Comments Management:
+**Requirement**: The system must allow users to create, view, delete their own posts and comments on the posts page.
+
+**Description**: Users should be able to create new posts, delete their own posts, comment on posts made by others, and delete their own comments. The posts page will support user interaction and community discussions related to IoT data.
+
+### Additional Details:
+
+**Post Creation**: Users must have the ability to create posts, providing a title and content.
+
+**Post Deletion**: Users can delete only their own posts, ensuring that no other users can modify or remove content that they do not own.
+
+**Commenting**: Users should be able to comment on any post and have discussions in the comment section.
+
+**Comment Deletion**: Users can delete only their own comments, ensuring the integrity of conversations.
+
+**Usability Target**: The posts and comments functionality should be intuitive, allowing users to easily manage their content without complications.
