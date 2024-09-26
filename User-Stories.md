@@ -42,3 +42,9 @@ Creating user stories for a website where users can view IoT serial data extract
 #### 6. Help and Support
 - **User Story 7**: As a **user**, I want to access a help section or FAQ so that I can find answers to common questions and troubleshoot issues.
 - **User Story 8**: As a **user**, I want to contact support via email so that I can get help with any problems I encounter.
+
+#### 7. Posts Page and User Interaction
+- **User Story 9**: As a **logged-in user**, I want to create a post on the posts page so that I can share updates, ask questions, or contribute information about IoT data or devices.
+- **User Story 10**: As a **logged-in user**, I want to delete my own posts so that I can remove outdated or incorrect information.
+- **User Story 11**: As a **logged-in user**, I want to comment on posts made by other users so that I can engage in discussions or provide feedback.
+- **User Story 12**: As a **logged-in user**, I want to delete my own comments on posts so that I can remove or correct any comments I have made.
