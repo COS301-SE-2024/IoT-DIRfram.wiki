@@ -81,7 +81,7 @@
 ## 7. Device Registration and Management:
 **Requirement:** The web application must support the registration and management of Raspberry Pi devices.
 
-**Description:** Users should be able to register their Raspberry Pi devices and assign multiple users to a single device.
+**Description:** Users should be able to register their Raspberry Pi devices.
 
 ### Additional Details:
 
@@ -102,6 +102,6 @@
 
 **Data Viewing:** Display data in a user-friendly format.
 
-**Data Deletion:** Provide secure mechanisms for users to delete data entries, ensuring data integrity.
+**Data Deletion:** Provide secure mechanisms for users to delete data entries, ensuring data integrity. Only the user is allowed to delete their own devices, comments or posts.
 
 **Usability Target:** Ensure data viewing and deletion functionalities are intuitive and responsive.
