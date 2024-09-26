@@ -31,7 +31,7 @@ Creating user stories for a website where users can view IoT serial data extract
 - **User Story 3**: As a **logged-in user**, I want to see an overview dashboard displaying all IoT data so that I can monitor the data extracted from all devices.
 
 #### 3. Device Management
-- **User Story 4**: As a **logged-in user**, I want to remove or deactivate IoT devices so that obsolete or malfunctioning devices are not displayed.
+- **User Story 4**: As a **logged-in user**, I want to remove my own IoT devices so that obsolete or malfunctioning devices are not displayed.
 
 #### 4. Data Export and Notifications
 - **User Story 5**: As a **user**, I want to export IoT data to XML or text format so that I can use it for further analysis in other tools.
