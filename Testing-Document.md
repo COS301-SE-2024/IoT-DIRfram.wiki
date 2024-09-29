@@ -36,7 +36,7 @@ The following procedures outline our approach to testing:
 
 ### 4.1 Test Case Development
 Test cases are developed in alignment with the project's requirements and specifications.
-Each feature or user story will have corresponding test cases to ensure complete coverage.
+Each feature or user story will have corresponding test cases to ensure high coverage.
 
 ### 4.2 Automated Testing
 Automated tests are implemented using Playwright for end-to-end testing and Jest for unit testing.
