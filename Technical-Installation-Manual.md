@@ -3,16 +3,19 @@
 # Hardware
 
 ## Overview
-This manual provides detailed steps for setting up our project on a Raspberry Pi and the website for this project on a Windows Operating System. The setup involves placing a repository in the `/usr/local/bin` directory, creating a udev rule, installing necessary packages and services, granting appropriate permissions, and ensuring required Python dependencies are installed.
+This manual provides detailed steps for setting up our project on a Raspberry Pi and the website for this project on a Windows Operating System. The setup for the Raspberry pi involves placing a repository in the `/usr/local/bin` directory, creating a udev rule, installing necessary packages and services, granting appropriate permissions, and ensuring required Python dependencies are installed. 
+We assume that you have downloaded all our files from our repository.
 
 ## Prerequisites
 - A Raspberry Pi running a Linux-based OS
 - Sudo privileges on the Raspberry Pi
 - Network access for installing packages
+- System/Server Running Windows or Unix-based OS    
 
 ## Step-by-Step Instructions
 
-### 1. Place the Repository in /usr/local/bin
+### Raspberry Pi:
+### 1. Place the /uart/bin folder from our Repository in /usr/local/bin
 Copy or clone the project repository to the `/usr/local/bin` directory:
 
 ```bash
@@ -40,7 +43,7 @@ sudo udevadm trigger
 ```
 
 ### 3. Install Necessary Packages and Services
-Install the at package and ensure the atd service is enabled and started:
+Install the adt package and ensure the atd service is enabled and started:
 
 ```bash
 sudo apt update
