@@ -6,3 +6,6 @@ Below is the current iteration of the Class diagram:
 
 # Database Diagram
 ![301 Database](https://github.com/user-attachments/assets/23770bd4-28d9-4ff2-a173-7f5255415ba0)
+
+# Deployment Diagram
+![DeploymentDiagram](https://github.com/COS301-SE-2024/IoT-DIRfram/blob/main/Documentation/DeploymentDiagram.png)
